@@ -4,7 +4,7 @@
 // const iniciar = document.querySelector(".iniciar");
 // const parar = document.querySelector(".parar");
 // const zerar = document.querySelector(".zerar");
-// const alerta = document.querySelector(".alerta");
+ const alerta = document.querySelector(".alerta");
 
 // // ------------------------------------------------- //
 function getTimeInSeconds(seconds) {
